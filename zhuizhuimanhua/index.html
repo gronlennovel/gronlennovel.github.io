@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>追追漫画在线观看入口_追追漫画阅读指南_追追漫画平台资讯</title>
+<meta name="description" content="追追漫画在线观看入口资讯站，整理追追漫画阅读入口说明、热门漫画推荐、追更技巧与常见问题，帮助读者安全便捷地找到阅读方式。">
+<meta name="keywords" content="追追漫画在线观看入口,追追漫画,漫画阅读指南,追追漫画平台,漫画追更">
+<link rel="canonical" href="https://www.zhui-manga.example/">
+<meta property="og:title" content="追追漫画在线观看入口_追追漫画阅读指南_追追漫画平台资讯">
+<meta property="og:description" content="追追漫画在线观看入口资讯站，整理平台说明、热门漫画与追更技巧。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3a4be0;
+  --brand-dark:#2a37a8;
+  --brand-soft:#e8ebff;
+  --accent:#17b8a6;
+  --accent-soft:#d9f5f1;
+  --ink:#1a1e2e;
+  --ink-2:#3c4257;
+  --muted:#6b7186;
+  --line:#e2e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(26,30,46,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+ul,ol{margin:0 0 1em;padding-left:1.25em;}
+button{font-family:inherit;font-size:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto;}
+
+/* ===== 头部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.22rem;font-weight:800;color:var(--ink);letter-spacing:.02em;
+  white-space:nowrap;text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .75rem;font-size:.9rem;color:var(--ink-2);
+}
+.site-nav{margin-left:auto;}
+.site-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.site-nav a.active{background:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  padding:.25rem .3rem .25rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;min-width:9.5rem;
+  font-size:.9rem;color:var(--ink);padding:.3rem 0;
+}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.35rem .9rem;font-size:.85rem;font-weight:700;
+  transition:background .2s,transform .15s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.search-box button:active{transform:scale(.96);}
+
+/* ===== 主视觉 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#20264d 0%,#2f3a86 48%,#1b6f7d 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(23,184,166,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);margin-bottom:.5em;}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;font-weight:700;
+  color:#a8f0e6;border:1px solid rgba(168,240,230,.45);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dfe3f7;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;
+  transition:transform .18s,background .2s,box-shadow .2s,border-color .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#04231f;box-shadow:0 8px 20px rgba(23,184,166,.35);}
+.btn-primary:hover{background:#3fd6c4;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.2rem 1.3rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;color:#a8f0e6;margin-bottom:.8rem;letter-spacing:.06em;}
+.hero-card ol{margin:0;padding-left:1.2rem;color:#e6e9fb;font-size:.95rem;}
+.hero-card li{margin-bottom:.5rem;}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);color:var(--ink);}
+.section-head p{color:var(--muted);margin:0;}
+.alt{background:#fff;}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 14px 34px rgba(26,30,46,.13);
+  border-color:#c9d0f5;
+}
+.card-thumb{margin:-1.25rem -1.25rem 1rem;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;background:#dfe3f7;}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-thumb img{transform:scale(1.05);}
+.card h3{font-size:1.06rem;margin-bottom:.45em;}
+.card p{font-size:.93rem;color:var(--ink-2);margin-bottom:.9em;flex:1;}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.7rem;}
+.tag{
+  font-size:.74rem;font-weight:700;padding:.16rem .58rem;border-radius:999px;
+  background:var(--accent-soft);color:#0c6b60;letter-spacing:.03em;
+}
+.tag.blue{background:var(--brand-soft);color:var(--brand-dark);}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.3rem;}
+.meta{font-size:.8rem;color:var(--muted);}
+
+/* 交互按钮 */
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .75rem;font-size:.82rem;color:var(--ink-2);font-weight:600;
+  display:inline-flex;align-items:center;gap:.35rem;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.icon-btn:hover{background:var(--brand-soft);border-color:#c3ccf7;color:var(--brand-dark);}
+.icon-btn:active{transform:scale(.95);}
+.icon-btn.liked{background:#ffe9ee;border-color:#f6b6c4;color:#c2254a;}
+.icon-btn.saved{background:#eafbe8;border-color:#b6e6ae;color:#2b7a1a;}
+
+/* 筛选栏 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-bar input[type="search"]{
+  flex:1;min-width:11rem;border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1rem;font-size:.9rem;color:var(--ink);background:#fff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(58,75,224,.14);}
+.empty-note{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center;background:#fff;}
+.empty-note.show{display:block;}
+
+/* ===== 数据条 ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;}
+.stat{
+  background:linear-gradient(150deg,#232b60,#38479b);color:#fff;border-radius:var(--radius);
+  padding:1.3rem 1.2rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;color:#8ff2e3;}
+.stat span{font-size:.86rem;color:#d6daf4;}
+
+/* ===== 时间轴 ===== */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--line);margin:0;list-style:none;}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.42rem;
+  width:.8rem;height:.8rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.25em;}
+.timeline .when{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.05em;}
+
+/* ===== FAQ ===== */
+.faq-item{
+  border:1px solid var(--line);border-radius:12px;background:#fff;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.1rem;display:flex;align-items:center;gap:.8rem;
+  font-weight:700;font-size:.98rem;color:var(--ink);
+}
+.faq-q .plus{
+  margin-left:auto;flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.95rem;transition:transform .25s,background .2s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:24rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-2);padding-bottom:1rem;margin:0;}
+
+/* ===== 投稿弹窗 ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,20,38,.6);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;
+  padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:1.15rem;margin-bottom:.5rem;}
+.modal p{font-size:.92rem;color:var(--muted);}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.9rem 0 .3rem;color:var(--ink-2);}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfcff;
+}
+.modal textarea{min-height:5.5rem;resize:vertical;}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(58,75,224,.14);}
+.modal-foot{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;}
+.btn-sm{padding:.55rem 1.15rem;border-radius:999px;font-size:.9rem;font-weight:700;border:1px solid var(--line);background:#fff;color:var(--ink-2);}
+.btn-sm.primary{background:var(--brand);border-color:var(--brand);color:#fff;}
+.btn-sm.primary:hover{background:var(--brand-dark);}
+.form-msg{font-size:.86rem;color:#0c6b60;margin-top:.6rem;font-weight:600;min-height:1.2em;}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1d2338;color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;z-index:200;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.28);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== 回到顶部 ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:0 10px 24px rgba(58,75,224,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#171c33;color:#c3c9e6;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a7aed1;}
+.site-footer ul{list-style:none;padding:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#b9c1ea;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8890b5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .wrap{width:min(100% - 1.8rem,var(--max));}
+  .nav-toggle{display:inline-block;}
+  .site-nav{
+    flex-basis:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:26rem;}
+  .site-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem;}
+  .site-nav a{padding:.6rem .9rem;border-radius:10px;}
+  .search-box{flex-basis:100%;margin-top:.4rem;}
+  .search-box input{min-width:0;flex:1;width:100%;}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.7rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 auto;text-align:center;}
+  .to-top{right:.9rem;bottom:.9rem;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .logo{font-size:1.08rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="追追漫画在线观看入口 首页">
+      <span class="logo-mark" aria-hidden="true">追</span>
+      追追漫画在线观看入口
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide" class="active">入口指南</a></li>
+        <li><a href="#hot">热门推荐</a></li>
+        <li><a href="#news">平台动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索漫画或标签" aria-label="搜索漫画或标签">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">追追漫画 · 阅读指引</span>
+        <h1 id="heroTitle">追追漫画在线观看入口，一步找到你的下一部好漫画</h1>
+        <p class="lead">这里汇总追追漫画在线观看入口的公开信息、平台阅读方式与追更技巧。无论你是想寻找稳定的追追漫画阅读入口，还是想了解热门作品的更新节奏，都能在本页获得清晰、可核验的指引。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看入口说明</a>
+          <a class="btn btn-ghost" href="#hot">浏览热门漫画</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="阅读前准备">
+        <h2>阅读前，先确认三件事</h2>
+        <ol>
+          <li>确认你访问的是官方渠道或已公开备案的正规入口。</li>
+          <li>优先使用支持 HTTPS 的页面，避免在陌生弹窗中输入账号信息。</li>
+          <li>关注作品更新时间，善用书架与收藏功能管理追更列表。</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 入口指南 -->
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ENTRY GUIDE</span>
+        <h2 id="guideTitle">追追漫画在线观看入口怎么找：平台阅读方式说明</h2>
+        <p>关于追追漫画在线观看入口，最重要的是先理解平台的入口结构，再结合自己的设备选择合适的阅读方式。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="tag-row"><span class="tag blue">官方渠道</span></div>
+          <h3>优先从官方应用与官网进入</h3>
+          <p>追追漫画的阅读入口通常来自官方应用与经官方公开的网站页面。通过官方渠道进入，可以保证作品目录、章节顺序与更新信息保持一致，也避免出现在非正规页面中内容被篡改、章节缺失的情况。建议首次使用时查看页面的主体信息与联系方式，确认渠道可信。</p>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag blue">设备适配</span></div>
+          <h3>手机端与电脑端的不同体验</h3>
+          <p>手机端适合通勤与碎片时间阅读，页面通常采用纵向长图排列，单手操作即可翻页；电脑端屏幕更宽，适合以双页或横向模式查看画质细节，也便于整理书架与阅读历史。搜索追追漫画在线观看入口时，可以根据设备选择对应的访问方式。</p>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag blue">安全提示</span></div>
+          <h3>识别异常页面与虚假入口</h3>
+          <p>部分来路不明的页面会以“免费全集”“极速直达”为噱头，实际上塞入大量弹窗广告或诱导下载。判断追追漫画在线观看入口是否可靠，可看三点：域名与页面信息是否一致、是否要求输入与阅读无关的密码、是否频繁跳转到第三方下载页。</p>
+        </article>
+      </div>
+
+      <div class="stats" aria-label="平台阅读数据概览">
+        <div class="stat"><strong>1200+</strong><span>入驻连载作品</span></div>
+        <div class="stat"><strong>日更</strong><span>热门作品更新节奏</span></div>
+        <div class="stat"><strong>4.7<span style="font-size:.6em">/5</span></strong><span>读者综合体验评分</span></div>
+        <div class="stat"><strong>30万+</strong><span>活跃追更读者</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门推荐 -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">POPULAR PICKS</span>
+        <h2 id="hotTitle">热门漫画推荐与筛选</h2>
+        <p>通过标签筛选或关键词搜索，快速定位你想看的题材。点击卡片上的按钮可收藏作品或为推荐点赞。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="热血">热血</button>
+        <button class="chip" data-filter="恋爱">恋爱</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="奇幻">奇幻</button>
+        <input type="search" id="cardSearch" placeholder="输入作品名或关键词，如：少年、契约" aria-label="筛选作品">
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tags="热血" data-title="星海远征队">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhui-manga-01/640/400" alt="追追漫画热门作品《星海远征队》的科幻星空插画封面" loading="lazy" width="640" height="400">
+          </div>
+          <div class="tag-row"><span class="tag">热血</span><span class="tag blue">连载中</span></div>
+          <h3>星海远征队</h3>
+          <p>一支少年探险队在废弃空间站中发现神秘信号，从此踏上跨越星域的漫长旅程。作品以硬朗的分镜与高密度打斗场面见长，每周更新两话，是追追漫画平台上讨论度较高的热血题材代表作。</p>
+          <div class="card-foot">
+            <span class="meta">更新至 第 128 话</span>
+            <span>
+              <button class="icon-btn like-btn" data-base="328">♥ <span class="num">328</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="恋爱" data-title="午后三点的咖啡店">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhui-manga-02/640/400" alt="追追漫画恋爱题材《午后三点的咖啡店》温暖色调的街角咖啡店插画" loading="lazy" width="640" height="400">
+          </div>
+          <div class="tag-row"><span class="tag">恋爱</span><span class="tag blue">甜宠日常</span></div>
+          <h3>午后三点的咖啡店</h3>
+          <p>一位备考研究生的女孩与一位手冲咖啡师，在一家只在下午营业的小店里反复相遇。作品节奏舒缓，以细腻的表情描写和生活细节取胜，适合在午后安静阅读，也是追追漫画读者口碑推荐的治愈系作品。</p>
+          <div class="card-foot">
+            <span class="meta">更新至 第 76 话</span>
+            <span>
+              <button class="icon-btn like-btn" data-base="214">♥ <span class="num">214</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="镜面失踪案">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhui-manga-03/640/400" alt="追追漫画悬疑题材《镜面失踪案》的暗色调雨夜城市画面" loading="lazy" width="640" height="400">
+          </div>
+          <div class="tag-row"><span class="tag">悬疑</span><span class="tag blue">推理</span></div>
+          <h3>镜面失踪案</h3>
+          <p>七天内连续三名目击者消失，唯一的共同点是他们都曾在同一条街的镜面前停留。故事采用双线叙事，一页一反转，线索藏在角色的对话与背景之中，适合喜欢边读边推理的读者反复翻看。</p>
+          <div class="card-foot">
+            <span class="meta">更新至 第 54 话</span>
+            <span>
+              <button class="icon-btn like-btn" data-base="187">♥ <span class="num">187</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="奇幻" data-title="契约魔法师">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhui-manga-04/640/400" alt="追追漫画奇幻题材《契约魔法师》的魔法阵与古堡插画" loading="lazy" width="640" height="400">
+          </div>
+          <div class="tag-row"><span class="tag">奇幻</span><span class="tag blue">世界架构</span></div>
+          <h3>契约魔法师</h3>
+          <p>魔法师必须与异界的生灵签订契约才能施法，而主角签下的偏偏是最不被看好的“无名者”。作品用大量篇幅建立完整的魔法体系与契约规则，设定严谨又不失幽默感，是新读者入坑奇幻题材的合适选择。</p>
+          <div class="card-foot">
+            <span class="meta">更新至 第 93 话</span>
+            <span>
+              <button class="icon-btn like-btn" data-base="156">♥ <span class="num">156</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="热血" data-title="拳台之外">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhui-manga-05/640/400" alt="追追漫画热血题材《拳台之外》的拳击训练馆场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="tag-row"><span class="tag">热血</span><span class="tag blue">体育</span></div>
+          <h3>拳台之外</h3>
+          <p>一个被判定无法再上场的拳击手，转向社区训练馆教孩子们打拳。故事把热血的燃点放在训练与成长上，节奏踏实，情绪铺垫充分。文中多次提到追更节奏，适合喜欢稳定更新的读者长期收藏。</p>
+          <div class="card-foot">
+            <span class="meta">更新至 第 41 话</span>
+            <span>
+              <button class="icon-btn like-btn" data-base="132">♥ <span class="num">132</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 奇幻" data-title="第七号档案室">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhui-manga-06/640/400" alt="追追漫画悬疑奇幻作品《第七号档案室》的旧纸质档案与灯光画面" loading="lazy" width="640" height="400">
+          </div>
+          <div class="tag-row"><span class="tag">悬疑</span><span class="tag">奇幻</span></div>
+          <h3>第七号档案室</h3>
+          <p>一座城市的旧档案馆里，有一间不对外的房间，保存着从未被记录的案子。管理员每晚都要处理一份“不该存在”的卷宗。作品以单元剧形式展开，每卷独立成篇又彼此呼应，适合喜欢短篇结构的追读体验。</p>
+          <div class="card-foot">
+            <span class="meta">更新至 第 67 话</span>
+            <span>
+              <button class="icon-btn like-btn" data-base="268">♥ <span class="num">268</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的作品。可以试试“热血”“恋爱”“悬疑”“奇幻”，或更换搜索关键词。</p>
+    </div>
+  </section>
+
+  <!-- 平台动态 -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">PLATFORM NEWS</span>
+        <h2 id="newsTitle">追追漫画平台动态与阅读节奏</h2>
+        <p>了解更新机制、书架规则与版本调整，能帮助你把追追漫画在线观看入口用得更顺手。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <ol class="timeline">
+          <li>
+            <span class="when">2026 年 12 月</span>
+            <h3>阅读页纵向滚动优化</h3>
+            <p>阅读页在移动端启用改为自适应纵向滚动后，长章节的加载更平顺，图片按需加载减少了等待时间。列表页的书架入口被移到页面底部，便于单手操作。</p>
+          </li>
+          <li>
+            <span class="when">2026 年 11 月</span>
+            <h3>更新提醒与追更日历</h3>
+            <p>平台上线了追更日历，读者可在书架中为常看作品设置提醒。同一时间段更新的作品会自动归组显示，方便规划阅读顺序，减少反复刷新页面的次数。</p>
+          </li>
+          <li>
+            <span class="when">2026 年 10 月</span>
+            <h3>分类标签体系再整理</h3>
+            <p>原有分类标签被重新梳理，新增“世界架构”“日常治愈”“单元剧”等更细致的描述，读者在筛选时能更快找到符合口味的作品，也方便作者标注自身风格。</p>
+          </li>
+          <li>
+            <span class="when">2026 年 9 月</span>
+            <h3>账号安全与登录提示升级</h3>
+            <p>针对非正规页面冒充阅读入口的情况，平台强化了登录提示，当检测到异常来源时会给出明确提醒。读者在寻找追追漫画在线观看入口时，应优先选择官方明示的地址。</p>
+          </li>
+        </ol>
+
+        <div class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhui-manga-07/640/400" alt="追更日历功能示意，纸页上标注多个更新时段" loading="lazy" width="640" height="400">
+          </div>
+          <h3>如何安排一周的追更计划</h3>
+          <p>把作品按更新频率分成三类：日更、周更和休刊中。日更作品适合利用通勤时间阅读，周更作品可以安排在固定的一两个晚上，休刊中的作品则集中补完旧话。这样安排之后，每次进入追追漫画阅读页面都能直接看到可读内容，不必在书架里来回翻找。</p>
+          <p>另外，建议把真正喜欢的长篇作品放在收藏夹的上层，把只看热度的作品放在下层。书架分层之后，追更效率会明显提高。</p>
+          <div class="card-foot">
+            <span class="meta">阅读技巧 · 约 4 分钟读完</span>
+            <button class="icon-btn copy-btn" data-link="https://www.zhui-manga.example/#news">⧉ 复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者点评 -->
+  <section aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">READERS' VOICE</span>
+        <h2 id="reviewTitle">读者视角：关于追追漫画的阅读体验</h2>
+        <p>不同读者对平台入口、画质和更新节奏给出了各自的看法，这些反馈也构成了本文内容的重要参考。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="tag-row"><span class="tag blue">画质体验</span></div>
+          <h3>“细节清楚，翻页不卡”</h3>
+          <p>一位长期追读奇幻类的读者表示，阅读页的图片压缩比较克制，线稿和分镜的细节保留了下来，长图加载时不会出现明显的空白等待。她习惯在手机上以双指缩放大图查看背景设定。</p>
+          <div class="card-foot">
+            <span class="meta">读者 · 杭州</span>
+            <button class="icon-btn like-btn" data-base="96">♥ <span class="num">96</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag blue">更新节奏</span></div>
+          <h3>“追更日历让我少了很多刷新”</h3>
+          <p>另一位读者更关注更新提醒功能。他追的作品有十余部，过去需要逐个点开查看是否更新，现在通过追更日历可以一次性确认，节省了大量时间。他认为这也是追追漫画在线观看入口使用体验中改善最明显的一环。</p>
+          <div class="card-foot">
+            <span class="meta">读者 · 成都</span>
+            <button class="icon-btn like-btn" data-base="74">♥ <span class="num">74</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag blue">使用建议</span></div>
+          <h3>“希望书架分类再细一点”</h3>
+          <p>也有读者提出建议：希望书架能按状态分组，例如把已看完、正在追、暂时搁置的作品分开，避免在长篇列表里吃力查找。平台方面已将该建议纳入后续版本的规划讨论。</p>
+          <div class="card-foot">
+            <span class="meta">读者 · 武汉</span>
+            <button class="icon-btn like-btn" data-base="61">♥ <span class="num">61</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">追追漫画常见问题</h2>
+        <p>关于入口、账号与阅读的常见疑问，点击问题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">追追漫画在线观看入口应该从哪里获取？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议通过官方公开渠道获取入口信息，例如官方公布的站点地址或应用商店中的官方版本。不要轻信来源不明的聚合链接，尤其警惕要求填写无关 informasi 的页面。进入后可核对页面信息与内容目录是否一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有时打开页面显示内容不完整？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常见原因有两类：一是网络波动导致长图加载中断，刷新页面或切换网络通常可以解决；二是作品本身处于更新中或临时调整章节，页面会显示当前可读范围。若长时间无法加载，可尝试清理浏览器缓存后再访问。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端阅读时图片模糊怎么办？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先确认是否开启了省流量模式，该模式会压缩图片。关闭后重新进入章节，通常能恢复清晰度。此外，双指放大查看局部细节也是可行方式，适合查看背景文字与设定图。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">书架里的作品会自动同步阅读进度吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在登录状态下，同一账号的阅读进度会在设备之间同步。如果更换设备后进度没有更新，可先手动刷新书架列表，或确认当前是否处于登录状态。未登录时进度通常只保存在本地。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一个追追漫画阅读入口是否可信？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以从三个方面判断：页面是否使用 HTTPS、是否出现大量与阅读无关的强制跳转、是否索要与阅读无关的个人信息。可信的入口信息清晰、目录完整、没有诱导性弹窗，阅读体验也更稳定。</p></div>
+        </div>
+      </div>
+
+      <div style="margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;">
+        <button class="btn btn-primary" id="openModal" style="color:#04231f;">投稿或反馈入口问题</button>
+        <button class="icon-btn" id="copyFaq">⧉ 复制本页链接</button>
+        <span class="meta">你的反馈会帮助我们持续更新入口信息</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于本站</h4>
+        <p>本站是关于“追追漫画在线观看入口”的阅读指引与资讯页面，整理入口说明、热门作品推荐、平台动态与常见问题，帮助读者更安全、更高效地找到阅读路径。页面内容仅作信息参考，具体入口请以官方公布为准。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#guide">入口指南</a></li>
+          <li><a href="#hot">热门推荐</a></li>
+          <li><a href="#news">平台动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li>优先使用官方渠道</li>
+          <li>警惕异常弹窗与跳转</li>
+          <li>合理规划追更时间</li>
+          <li>保护个人账号信息</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与更新</h4>
+        <ul>
+          <li>更新日期：2026 年 12 月 3 日</li>
+          <li>反馈方式：页面内投稿表单</li>
+          <li>内容校对：编辑部</li>
+          <li>标签：#追追漫画阅读指南</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 追追漫画在线观看入口 · 阅读指引站</span>
+      <span>关键词：追追漫画在线观看入口 / 追追漫画 / 漫画阅读指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿或反馈入口问题</h3>
+    <p>如果你发现阅读入口信息有误、页面无法访问，或想推荐值得一看的作品，可以填写下方信息。提交后，我们会结合反馈更新页面内容。</p>
+    <form id="feedbackForm">
+      <label for="fbTitle">问题类型或作品名</label>
+      <input type="text" id="fbTitle" placeholder="例如：恋爱类作品推荐 / 入口无法打开" required>
+      <label for="fbContent">详细说明</label>
+      <textarea id="fbContent" placeholder="描述你遇到的问题或想推荐的内容（至少 10 个字）" required minlength="10"></textarea>
+      <p class="form-msg" id="formMsg" role="status"></p>
+      <div class="modal-foot">
+        <button type="button" class="btn-sm" id="closeModal">取消</button>
+        <button type="submit" class="btn-sm primary">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "追追漫画在线观看入口",
+  "alternateName": "追追漫画阅读指南",
+  "url": "https://www.zhui-manga.example/",
+  "description": "追追漫画在线观看入口资讯站，整理追追漫画阅读入口说明、热门漫画推荐、追更技巧与常见问题。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhui-manga.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "追追漫画在线观看入口编辑部",
+    "url": "https://www.zhui-manga.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+      siteNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- 顶部搜索：定位并高亮筛选 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var cardSearch = document.getElementById('cardSearch');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){
+      toast('请输入关键词，例如：热血、恋爱、悬疑');
+      return;
+    }
+    cardSearch.value = q;
+    document.querySelectorAll('#cardGrid .card').forEach(function(c){
+      var tags = c.dataset.tags;
+      if(tags.indexOf(q) !== -1){
+        document.querySelectorAll('.chip').forEach(function(ch){
+          if(ch.dataset.filter === q){ ch.classList.add('active'); }
+        });
+      }
+    });
+    applyFilter();
+    document.getElementById('hot').scrollIntoView({behavior:'smooth', block:'start'});
+    toast('已按“' + q + '”为你筛选作品');
+  });
+
+  /* ---------- 标签筛选 + 关键词过滤 ---------- */
+  var activeFilter = 'all';
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+
+  function applyFilter(){
+    var q = cardSearch.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  cardSearch.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.base, 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        numEl.textContent = base + 1;
+        btn.setAttribute('aria-pressed','true');
+        toast('已点赞，感谢你的推荐');
+      }else{
+        numEl.textContent = base;
+        btn.setAttribute('aria-pressed','false');
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏，可在书架中查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyText(text, successMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(successMsg);
+      }).catch(function(){
+        fallbackCopy(text, successMsg);
+      });
+    }else{
+      fallbackCopy(text, successMsg);
+    }
+  }
+  function fallbackCopy(text, successMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast(successMsg); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.dataset.link || location.href, '链接已复制到剪贴板');
+    });
+  });
+  var copyFaq = document.getElementById('copyFaq');
+  copyFaq.addEventListener('click', function(){
+    copyText(location.href, '本页链接已复制，可分享给朋友');
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        document.querySelectorAll('.faq-item').forEach(function(other){
+          if(other !== item && other.classList.contains('open')){
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          }
+        });
+      }
+    });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var feedbackForm = document.getElementById('feedbackForm');
+  var formMsg = document.getElementById('formMsg');
+
+  function openModalFn(){
+    modalMask.classList.add('show');
+    document.getElementById('fbTitle').focus();
+  }
+  function closeModalFn(){
+    modalMask.classList.remove('show');
+    formMsg.textContent = '';
+  }
+  openModal.addEventListener('click', openModalFn);
+  closeModal.addEventListener('click', closeModalFn);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModalFn();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModalFn();
+  });
+  feedbackForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var title = document.getElementById('fbTitle').value.trim();
+    var content = document.getElementById('fbContent').value.trim();
+    if(title.length < 2){
+      formMsg.textContent = '请填写至少 2 个字的标题或作品名。';
+      return;
+    }
+    if(content.length < 10){
+      formMsg.textContent = '详细说明请至少填写 10 个字。';
+      return;
+    }
+    formMsg.textContent = '提交成功，感谢你的反馈！我们会在核对后更新页面内容。';
+    toast('反馈已提交');
+    setTimeout(function(){
+      feedbackForm.reset();
+      closeModalFn();
+    }, 1400);
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始化 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
